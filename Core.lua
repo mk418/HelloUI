@@ -1,6 +1,6 @@
 local ADDON_NAME, ns = ...
 ns.ADDON_NAME = ADDON_NAME
-ns.VERSION = "0.2.10"
+ns.VERSION = "0.2.11"
 
 local PREFIX = "|cff80c0ffHelloUI|r "
 
