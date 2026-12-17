@@ -1033,6 +1033,16 @@ warlockCluster._scripts.OnHide_hook()
 eq(settingValues["PROXY_SHOW_ACTIONBAR_4"], true, "hiding Warlock restores bar4")
 eq(_G.PetActionBar._alpha, 1, "hiding Warlock restores the stock pet bar")
 
+local hunterCluster = Frame.new("HelloHunterCluster", _G.UIParent)
+ok(HelloUIClassBarAPI.Register("HelloHunter", hunterCluster, function() end),
+    "HelloHunter cluster registered")
+eq(settingValues["PROXY_SHOW_ACTIONBAR_4"], false, "visible Hunter cluster also suppresses bar4")
+eq(_G.PetActionBar._alpha, 0, "visible Hunter cluster suppresses the stock pet bar")
+hunterCluster:Hide()
+hunterCluster._scripts.OnHide_hook()
+eq(settingValues["PROXY_SHOW_ACTIONBAR_4"], true, "hiding Hunter restores bar4")
+eq(_G.PetActionBar._alpha, 1, "hiding Hunter restores the stock pet bar")
+
 warriorCluster:Show()
 warriorCluster._scripts.OnShow_hook()
 ns.Config:Set("enabled", false)
