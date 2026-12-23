@@ -18,9 +18,10 @@ local CLASS_BAR_SETS = {
     HelloWarrior = { bar1 = true, bar2 = true, bar3 = true },
     HelloDruid   = { bar1 = true, bar2 = true, bar3 = true },
     HelloRogue   = { bar1 = true, bar2 = true, bar3 = true },
-    -- Mage, Paladin, Warlock and Hunter utility banks occupy the right-hand block when bottom-aligned.
+    -- Mage, Paladin, Priest, Warlock and Hunter utility banks occupy the right-hand block when bottom-aligned.
     HelloMage    = { bar1 = true, bar2 = true, bar3 = true, bar4 = true },
     HelloPaladin = { bar1 = true, bar2 = true, bar3 = true, bar4 = true },
+    HelloPriest  = { bar1 = true, bar2 = true, bar3 = true, bar4 = true },
     HelloWarlock = { bar1 = true, bar2 = true, bar3 = true, bar4 = true, pet = true },
     HelloHunter  = { bar1 = true, bar2 = true, bar3 = true, bar4 = true, pet = true },
 }

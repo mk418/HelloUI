@@ -294,9 +294,9 @@ DragonflightUI's layout was its default.
 - **Stance bars, totem bars, healer grids, ability bars.** HelloWarrior,
   HelloTotems and HelloHealer own these. HelloUI hides Blizzard's; it never
   draws a replacement. HelloWarrior, HelloMage, HelloWarlock, HelloHunter,
-  HelloPaladin, HelloDruid and HelloRogue can register their cluster through `HelloUIClassBarAPI`: while
+  HelloPaladin, HelloPriest, HelloDruid and HelloRogue can register their cluster through `HelloUIClassBarAPI`: while
   that cluster is visible, bars 1-3 are effective additions to `barsOff`
-  without mutating the profile. Mage, Paladin, Warlock and Hunter also add bar 4, while
+  without mutating the profile. Mage, Paladin, Priest, Warlock and Hunter also add bar 4, while
   Warlock and Hunter add the pet bar. An untouched cluster follows MainActionBar's bottom anchor.
   Hiding the cluster or disabling HelloUI hands the configured bars back.
   HelloHealer's `HelloHealerMainHeader1` is the corresponding runtime signal on

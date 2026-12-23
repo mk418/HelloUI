@@ -36,10 +36,10 @@ text permanently readable. See `DESIGN.md` for the evidence and the reasoning.
   the player level cap, even on clients where `UnitXPMax()` remains nonzero.
 - **Class-colours the player health bar.**
 - **Makes room for the class combat addons.** While a visible HelloWarrior,
-  HelloMage, HelloWarlock, HelloHunter, HelloPaladin, HelloDruid, or HelloRogue
-  cluster is registered, central action bars 1-3 are suppressed and the untouched cluster
+  HelloMage, HelloWarlock, HelloHunter, HelloPaladin, HelloPriest, HelloDruid, or
+  HelloRogue cluster is registered, central action bars 1-3 are suppressed and the untouched cluster
   occupies their bottom-centre anchor.
-  HelloMage, HelloPaladin, HelloWarlock and HelloHunter also suppress bar 4 for their attached
+  HelloMage, HelloPaladin, HelloPriest, HelloWarlock and HelloHunter also suppress bar 4 for their attached
   utility banks; HelloWarlock and HelloHunter replace the stock pet bar as well. Hiding the
   cluster or disabling HelloUI restores the configured bars.
 - **Detects a detached target-of-target frame** after login and offers a
